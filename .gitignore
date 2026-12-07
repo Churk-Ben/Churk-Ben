@@ -43,3 +43,7 @@ Thumbs.db
 
 # VitePress server files
 .vitepress/.temp
+
+# temp files
+/tmp/
+/temp/
